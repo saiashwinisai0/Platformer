@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class CharacterAnimController : MonoBehaviour
+public class PlayerController : MonoBehaviour
 {
     Animator animator;
     Rigidbody2D Rigidbody2D;
